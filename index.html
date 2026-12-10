@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <ul id="menu">
+        <li>
+          <a href="index.html">Главная </a>
+        </li>
+
+        <li>
+          <a href="about.html">О нас</a>
+        </li>
+        <li>
+          <a href="menu.html ">Меню </a>
+        </li>
+        <li>
+          <a href="products.html">Продукты </a>
+        </li>
+        <li>
+            <a href="automiz.html">Авторизация</a>
+        </li>
+        <li>
+            <a href="otziv.html">Отзывы</a>
+        </li>
+      <li>
+          <a href="index.html#feedback">Обратная связь</a>
+        </li>
+      </ul>
+      <div id="presentation">
+        <p>Приветствуем Вас в нашей кофейне CoffeLike</p>
+      </div>
+    </header>
+    <main>
+      <div class="bg-blue">
+        <div class="white-wrapper">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm">
+                <h2>О кофейне</h2>
+                <p>
+                  Coffee Like - место, где можно отвлечься от всего - с хорошим
+                  кофе, вкусной выпечкой и дружелюбным персоналом. Место, куда
+                  захочется возвращаться снова и снова.Нам важно, чтобы наш кофе
+                  был качественным и вкусным, поэтому мы закупаем только
+                  качественное сырье с оценками от 80 баллов SCA для
+                  коммерческих сортов и от 85 баллов для микролотов из стран
+                  Океании, Центральной и Южной Америки, Азии, Африки. 
+                </p>
+              </div>
+              <div class="col-sm">
+                <img src="images/about-us.jpg" alt="Картинка 1" width="100%" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-sm">
+                <img src="images/coffee.jpg" alt="Картинка 3" width="100%" />
+              </div>
+              <div class="col-sm">
+                <h2>О кофе</h2>
+                <p>
+                  В нашем магазине мы используем кофейную смесь Колумбия Ла
+                  Луна. Это смесь зерен 100% Арабики. Степень обжарки - средняя.
+                  А оборудование последнего поколения итальянской марки "La
+                  Marzocco" позволяет нам варить кофе высшего класса.
+                </p>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-sm">
+                <h2>О чае</h2>
+                <p>
+                  Хороший чай уместен всегда и везде, в уединении он поможет
+                  собраться с мыслями и сконцентрироваться, придать ясность, в
+                  компании друзей поможет чувствовать себя непринуждённо,
+                  расслабленно. Каждый сорт чая создаёт своё уникальное ощущение
+                  пространства и время. Чай - отличная возможность встретиться
+                  всей семьёй за столом и поделиться новостями, а разнообразная
+                  и качественная посуда способна придать каждому чаепитию свою
+                  уникальность и создать неповторимую атмосферу.
+                </p>
+              </div>
+              <div class="col-sm">
+                <img src="images/tea.jpg" alt="Картинка 4" width="100%" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>Copyright Долгих Максим</div>
+    </footer>
+    <dialog id="feedback" class="feedback" aria-labelledby="feedback-title">
+      <div class="feedback-box">
+        <button type="button" class="feedback-close" id="feedback-close" aria-label="Закрыть">&times;</button>
+        <h2 id="feedback-title">Обратная связь</h2>
+        <form class="feedback-form" id="feedback-form">
+          <label for="fb-name">Имя</label>
+          <input type="text" id="fb-name" name="name" placeholder="Анна" required />
+
+          <select name="method" id="fb-method" aria-label="Способ связи">
+            <option>Написать</option>
+            <option>Позвонить</option>
+          </select>
+
+          <input type="tel" id="fb-phone" name="phone" aria-label="Телефон"
+                 placeholder="+7(777)-777-77-77" pattern="[+0-9()\-\s]{10,}"
+                 title="Например: +7(777)-777-77-77" required />
+
+          <button type="submit" class="btn-light">Отправить</button>
+        </form>
+      </div>
+    </dialog>
+
+    <script src="feedback.js"></script>
+  </body>
+</html>
